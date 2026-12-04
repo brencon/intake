@@ -13,7 +13,7 @@
 		});
 		it('add a random number of leading zeros', function() {
 			var num = 2;
-			var randomLength = Math.floor(Math.random()*100);
+			var randomLength = Math.floor(Math.random()*99) + 1; // 1 to 99: a length of 0 cannot hold the number itself
 			var result = intake.addLeadingZeros(num, randomLength);
 			expect(result.length).to.equal(randomLength);
 			var leadingCharacterSum = 0;

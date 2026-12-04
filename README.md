@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/brencon/intake.svg?branch=master)](https://travis-ci.org/brencon/intake) [![Coverage Status](https://coveralls.io/repos/brencon/intake/badge.svg?branch=master&service=github)](https://coveralls.io/github/brencon/intake?branch=master)
+[![CI](https://github.com/brencon/intake/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/brencon/intake/actions/workflows/ci.yml)
 
 [![NPM](https://nodei.co/npm/intake.png)](https://nodei.co/npm/intake/)
 
@@ -41,13 +41,13 @@ This module was created out of a need to access a global library of JavaScript h
 `bower install intake -S`
 
 ## Tests
-`npm test`
+`npm test` runs the tests. `npm run lint` runs JSHint. `npm run check` runs both, with coverage.
 
 ## Code Coverage
-Code coverage is maintained using [Istanbul](http://gotwarlost.github.io/istanbul/) with [Coveralls](https://coveralls.io) reporting.
+Code coverage is measured with [nyc](https://github.com/istanbuljs/nyc) (`npm run cover`).
 
 ## Continuous Integration
-Continuous integration provided by [Travis CI](https://travis-ci.org).
+Continuous integration runs on GitHub Actions (`.github/workflows/ci.yml`) on Node 20, 22 and 24.
 
 ## Contributing
 In lieu of a formal style guide, take care to maintain the existing coding style. Add unit tests for any new or changed functionality. Lint and test your code.
